@@ -19,7 +19,7 @@ export default async function FestivalsPage() {
     <div className="page on page-in">
       <PageHead
         crumb="Festival Calendar"
-        title={<>Tshechu dates for<br />2025 and 2026</>}
+        title={<>Tshechu dates for<br />2027 and 2028</>}
         intro="Mask dance festivals across the dzongkhags. Dates are tentative until confirmed by the respective dzong. Always reconfirm with your operator before committing a group."
       />
       <section className="pad-s">
